@@ -77,5 +77,3 @@ This project is a **Python notebook** that allows you to analyze any CSV dataset
 * **Pandas** (data analysis)
 * **Matplotlib** (visualizations)
 * **OpenRouter API** (AI explanations)
-
-Do you want me to do that?
